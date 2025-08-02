@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Carousel</title>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"> </script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"> </script>
+
+        <style>
+
+            .carousel-inner .item{
+                width: 100%;
+                height: 650px;
+                object-fit: cover;
+                margin: auto;
+            }
+            #mycarousel{
+                margin: auto;
+                max-width: 100%;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="container">
+
+            <h2>Carousel Example</h2>
+
+            <div id="mycarousel" class="carousel slide">
+                <ol class="carousel-indicators">
+                    <li data-target="#mycarousel" data-slide-to="0" class="active"></li>
+                    <li data-target="#mycarousel" data-slide-to="1"></li>
+                    <li data-target="#mycarousel" data-slide-to="2"></li>
+                </ol>
+            
+
+            <div class="carousel-inner">
+                <div class="item active">
+                    <img src="ninja1.jpg" alt="Ninja">
+                </div>
+
+                <div class="item">
+                    <img src="gtr1.jpg" alt="GTR">
+                </div>
+
+                <div class="item">
+                    <img src="godzilla.jpg" alt="Godzilla">
+                </div>
+            </div>
+
+            <a class="left carousel-control" href="#mycarousel" data-slide="prev">
+                <span class="glyphicon glyphicon-chevron-left"></span>
+            </a>
+
+            <a class="right carousel-control" href="#mycarousel" data-slide="next">
+                <span class="glyphicon glyphicon-chevron-right"></span>
+            </a>
+            </div>
+        </div>
+    </body>
+</html>
